@@ -38,7 +38,7 @@
     "@types/lodash-es": "~4.17.12",
     "@types/node": "~26.6.0",
     "cf": "^1.0.0",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.75.0",
     "ts-node": "~10.9.2",
     "typescript": "~6.0.0"
